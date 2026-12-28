@@ -1,0 +1,9 @@
+[
+    {
+        "id_presente": "1",
+        "convidado": "Nome do Convidado",
+        "mensagem": "Mensagem de exemplo para os noivos",
+        "data": "2026-01-01 12:00:00",
+        "status": "pendente"
+    }
+]
